@@ -1,0 +1,17 @@
+[project]
+name = "classification"
+version = "0.1.0"
+description = "Product classification with Mistral Classifier Factory"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai>=2.1.0",
+    "datasets",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "tqdm",
+    "pydantic",
+    "python-dotenv",
+    "ipykernel",
+]
